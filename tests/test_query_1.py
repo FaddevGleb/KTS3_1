@@ -1,11 +1,11 @@
 import datetime
 
-from sqlalchemy import Engine, text
+from sqlalchemy import engine, text
 
 from sql_queries import TASK_1_QUERY
 
 
-async def test_query_1(engine: Engine) -> None:
+async def test_query_1(engine: engine) -> None:
     #  flight_no | duration
     # -----------+----------
     #  PG0235    | 00:25:00

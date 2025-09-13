@@ -1,9 +1,9 @@
-from sqlalchemy import Engine, text
+from sqlalchemy import engine, text
 
 from sql_queries import TASK_2_QUERY
 
 
-async def test_query_2(engine: Engine) -> None:
+async def test_query_2(engine: engine) -> None:
     #  flight_no | count
     # -----------+-------
     #  PG0260    |    27
